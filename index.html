@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year 2027</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="sky"></canvas>
+
+  <header class="hud-top">
+    <div class="hud-group">
+      <button id="musicBtn" class="pill-btn" type="button">🎵 Music Off</button>
+      <button id="sfxBtn" class="pill-btn" type="button">🎆 SFX Off</button>
+    </div>
+    <div class="hud-group">
+      <button id="previewBtn" class="pill-btn" type="button">✨ Preview 2027</button>
+      <button id="finaleBtn" class="pill-btn accent" type="button">🚀 Grand Finale</button>
+      <button id="shareBtn" class="pill-btn" type="button">🔗 Personalize</button>
+    </div>
+  </header>
+
+  <main class="center-stage">
+    <div class="badge" id="badgeText">Countdown to Midnight</div>
+    <h1 class="hero-title" id="heroTitle">Happy New Year 2027</h1>
+    <p class="wish-line" id="wishLine">Wishing you bright beginnings, calm nights, and unforgettable moments ahead.</p>
+    <div class="from-line" id="fromLine"></div>
+
+    <section class="countdown" aria-label="Countdown to January 1, 2027">
+      <div class="unit"><span class="num" id="d">00</span><span class="lbl">Days</span></div>
+      <div class="unit"><span class="num" id="h">00</span><span class="lbl">Hours</span></div>
+      <div class="unit"><span class="num" id="m">00</span><span class="lbl">Minutes</span></div>
+      <div class="unit"><span class="num" id="s">00</span><span class="lbl">Seconds</span></div>
+    </section>
+
+    <div class="celebration-banner" id="celebrationBanner">Cheers to 2027! 🥂</div>
+  </main>
+
+  <div class="hint">Tap anywhere in the sky to launch fireworks • Release a lantern below</div>
+
+  <form class="hud-bottom" id="lanternForm">
+    <input id="lanternInput" type="text" maxlength="48" placeholder="Write a New Year wish to release a sky lantern..." />
+    <button class="pill-btn accent" type="submit">Release</button>
+  </form>
+
+  <div class="modal-backdrop" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+    <div class="modal">
+      <h2 id="shareTitle">Personalize & Share</h2>
+      <p>Create a custom link with your name and New Year wish.</p>
+      <label for="senderName">From</label>
+      <input id="senderName" type="text" maxlength="40" placeholder="e.g., Alex" />
+      <label for="customWish">Your Wish</label>
+      <textarea id="customWish" rows="3" maxlength="160" placeholder="Wishing you joy, health, and success in 2027!"></textarea>
+      <div class="modal-actions">
+        <button class="pill-btn" type="button" id="closeModalBtn">Close</button>
+        <button class="pill-btn accent" type="button" id="generateLinkBtn">Copy Link</button>
+      </div>
+      <div class="share-output" id="shareOutput"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
